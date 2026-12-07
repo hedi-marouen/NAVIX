@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="ROBOT ENSI" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/ROBOT ENSI" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/ROBOT ENSI" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add directory="C:/Users/USER/Downloads/SDL2-devel-2.32.10-mingw/SDL2-2.32.10/x86_64-w64-mingw32/include" />
+		</Compiler>
+		<Linker>
+			<Add library="mingw32" />
+			<Add library="../../../../Downloads/SDL2-devel-2.32.10-mingw/SDL2-2.32.10/x86_64-w64-mingw32/lib/libSDL2main.a" />
+			<Add library="../../../../Downloads/SDL2-devel-2.32.10-mingw/SDL2-2.32.10/x86_64-w64-mingw32/lib/libSDL2.a" />
+			<Add library="setupapi" />
+			<Add library="ole32" />
+			<Add library="gdi32" />
+			<Add library="imm32" />
+			<Add library="version" />
+			<Add library="uuid" />
+			<Add library="oleaut32" />
+			<Add library="winmm" />
+			<Add directory="C:/Users/USER/Downloads/SDL2-devel-2.32.10-mingw/SDL2-2.32.10/x86_64-w64-mingw32/lib" />
+		</Linker>
+		<Unit filename="capteur.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="capteur.h" />
+		<Unit filename="commande.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="commande.h" />
+		<Unit filename="file.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="file.h" />
+		<Unit filename="gestionnaire.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="gestionnaire.h" />
+		<Unit filename="journal.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="journal.h" />
+		<Unit filename="main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="moteur.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="moteur.h" />
+		<Unit filename="statistiques.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="statistiques.h" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
