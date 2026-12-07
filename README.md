@@ -34,7 +34,7 @@ Le système permet de gérer les déplacements normaux, de traiter les situation
 
 - Implémentation d'une file pour les commandes normales.
 - Implémentation d'une file pour les commandes urgentes.
-- Utilisation de listes chaînées.
+- Utilisation du principe d'une file dynamique (chainée)
 - Développement des fonctions :
   - `ajouter_commande_normale()`
   - `ajouter_commande_urgente()`
